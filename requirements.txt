@@ -1,0 +1,13 @@
+Flask
+flask-cors
+python-dotenv
+openai
+
+# LangChain + OpenAI
+langchain
+langchain-community
+langchain-openai
+langchain_neo4j
+
+# Neo4j
+neo4j
